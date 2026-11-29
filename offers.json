@@ -1,5 +1,76 @@
 {
-  "checked_at": "2026-11-29T05:17:18.748008+00:00",
+  "checked_at": "2026-11-29T09:00:34.984679+00:00",
   "source_connected": true,
-  "offers": []
+  "offers": [
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-02-07",
+      "return": "2027-02-17",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3560,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-11-29T09:00:34.984679+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-02-07",
+      "return": "2027-02-17",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3507,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-11-29T09:00:34.984679+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-02-07",
+      "return": "2027-02-17",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3843,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-11-29T09:00:34.984679+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-02-07",
+      "return": "2027-02-17",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3870,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-11-29T09:00:34.984679+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-02-07",
+      "return": "2027-02-17",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3892,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-11-29T09:00:34.984679+00:00"
+    }
+  ]
 }
