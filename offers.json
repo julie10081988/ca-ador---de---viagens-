@@ -1,104 +1,118 @@
 {
-  "checked_at": "2026-12-01T02:00:28.884403+00:00",
+  "checked_at": "2026-12-01T06:32:31.324925+00:00",
   "source_connected": true,
   "offers": [
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3216,
+      "price_brl": 2321,
       "currency": "BRL",
-      "airline": "LATAM",
+      "airline": "JetSMART",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3220,
+      "price_brl": 2470,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3266,
+      "price_brl": 2487,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3277,
+      "price_brl": 2459,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3205,
+      "price_brl": 2548,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3211,
+      "price_brl": 2570,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     },
     {
       "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
+      "destination": "Santiago",
+      "destination_code": "SCL",
       "departure": "2027-03-12",
       "return": "2027-03-22",
       "international": true,
       "type": "cash",
-      "price_brl": 3286,
+      "price_brl": 2584,
       "currency": "BRL",
       "airline": "LATAM",
       "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-01T02:00:28.884403+00:00"
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Santiago",
+      "destination_code": "SCL",
+      "departure": "2027-03-12",
+      "return": "2027-03-22",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2675,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-01T06:32:31.324925+00:00"
     }
   ]
 }
