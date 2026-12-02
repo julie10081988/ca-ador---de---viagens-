@@ -1,5 +1,62 @@
 {
-  "checked_at": "2026-12-02T14:24:44.654753+00:00",
+  "checked_at": "2026-12-02T18:02:23.500158+00:00",
   "source_connected": true,
-  "offers": []
+  "offers": [
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-04-15",
+      "return": "2027-04-25",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2114,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-02T18:02:23.500158+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-04-15",
+      "return": "2027-04-25",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2180,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-02T18:02:23.500158+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-04-15",
+      "return": "2027-04-25",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2585,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-02T18:02:23.500158+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Buenos Aires",
+      "destination_code": "EZE",
+      "departure": "2027-04-15",
+      "return": "2027-04-25",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2640,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-02T18:02:23.500158+00:00"
+    }
+  ]
 }
