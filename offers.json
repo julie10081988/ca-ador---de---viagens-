@@ -1,20 +1,5 @@
 {
-  "checked_at": "2026-12-06T05:16:46.396144+00:00",
+  "checked_at": "2026-12-06T09:03:20.348359+00:00",
   "source_connected": true,
-  "offers": [
-    {
-      "origin": "REC",
-      "destination": "Santiago",
-      "destination_code": "SCL",
-      "departure": "2027-01-09",
-      "return": "2027-01-19",
-      "international": true,
-      "type": "cash",
-      "price_brl": 3674,
-      "currency": "BRL",
-      "airline": "LATAM",
-      "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-06T05:16:46.396144+00:00"
-    }
-  ]
+  "offers": []
 }
