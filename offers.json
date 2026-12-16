@@ -1,20 +1,5 @@
 {
-  "checked_at": "2026-12-16T03:43:52.166146+00:00",
+  "checked_at": "2026-12-16T15:24:01.096822+00:00",
   "source_connected": true,
-  "offers": [
-    {
-      "origin": "REC",
-      "destination": "Buenos Aires",
-      "destination_code": "EZE",
-      "departure": "2027-02-17",
-      "return": "2027-02-27",
-      "international": true,
-      "type": "cash",
-      "price_brl": 3718,
-      "currency": "BRL",
-      "airline": "LATAM",
-      "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-16T03:43:52.166146+00:00"
-    }
-  ]
+  "offers": []
 }
