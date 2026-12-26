@@ -1,5 +1,62 @@
 {
-  "checked_at": "2026-12-25T21:19:18.264117+00:00",
+  "checked_at": "2026-12-26T05:52:38.555131+00:00",
   "source_connected": true,
-  "offers": []
+  "offers": [
+    {
+      "origin": "REC",
+      "destination": "Santiago",
+      "destination_code": "SCL",
+      "departure": "2027-04-08",
+      "return": "2027-04-18",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2441,
+      "currency": "BRL",
+      "airline": "Aerolineas Argentinas, Gol",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-26T05:52:38.555131+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Santiago",
+      "destination_code": "SCL",
+      "departure": "2027-04-08",
+      "return": "2027-04-18",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2557,
+      "currency": "BRL",
+      "airline": "LATAM",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-26T05:52:38.555131+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Santiago",
+      "destination_code": "SCL",
+      "departure": "2027-04-08",
+      "return": "2027-04-18",
+      "international": true,
+      "type": "cash",
+      "price_brl": 2915,
+      "currency": "BRL",
+      "airline": "Aerolineas Argentinas, Gol",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-26T05:52:38.555131+00:00"
+    },
+    {
+      "origin": "REC",
+      "destination": "Santiago",
+      "destination_code": "SCL",
+      "departure": "2027-04-08",
+      "return": "2027-04-18",
+      "international": true,
+      "type": "cash",
+      "price_brl": 3012,
+      "currency": "BRL",
+      "airline": "Aerolineas Argentinas, Gol",
+      "url": "https://www.google.com/travel/flights",
+      "checked_at": "2026-12-26T05:52:38.555131+00:00"
+    }
+  ]
 }
