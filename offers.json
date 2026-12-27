@@ -1,34 +1,5 @@
 {
-  "checked_at": "2026-12-27T05:44:29.989237+00:00",
+  "checked_at": "2026-12-27T15:20:49.587009+00:00",
   "source_connected": true,
-  "offers": [
-    {
-      "origin": "REC",
-      "destination": "Madri",
-      "destination_code": "MAD",
-      "departure": "2027-04-28",
-      "return": "2027-05-08",
-      "international": true,
-      "type": "cash",
-      "price_brl": 3989,
-      "currency": "BRL",
-      "airline": "Tap Air Portugal",
-      "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-27T05:44:29.989237+00:00"
-    },
-    {
-      "origin": "REC",
-      "destination": "Madri",
-      "destination_code": "MAD",
-      "departure": "2027-04-28",
-      "return": "2027-05-08",
-      "international": true,
-      "type": "cash",
-      "price_brl": 3989,
-      "currency": "BRL",
-      "airline": "Tap Air Portugal",
-      "url": "https://www.google.com/travel/flights",
-      "checked_at": "2026-12-27T05:44:29.989237+00:00"
-    }
-  ]
+  "offers": []
 }
